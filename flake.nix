@@ -12,9 +12,11 @@
         devShells.default = pkgs.mkShell {
           name = "leetcode";
           packages = with pkgs; [
+            # C/C++
             clang_22
             clang-tools
             cmake
+            gnumake
             gdb
             criterion
           ];
