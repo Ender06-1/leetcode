@@ -24,6 +24,9 @@
             go_1_27
             gofumpt
             gotools
+
+            # Javascript/Typescript
+            nodejs_26
           ];
         };
       };
