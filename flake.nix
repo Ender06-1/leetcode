@@ -19,6 +19,11 @@
             gnumake
             gdb
             criterion
+
+            # Go
+            go_1_27
+            gofumpt
+            gotools
           ];
         };
       };
