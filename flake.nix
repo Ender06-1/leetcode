@@ -16,6 +16,7 @@
             clang-tools
             cmake
             gdb
+            criterion
           ];
         };
       };

@@ -8,6 +8,10 @@ target_sources(two_sum
                 solution.cc
                 test.cc
 )
+target_link_libraries(two_sum
+        PRIVATE
+                criterion
+)
 target_compile_features(two_sum
         PRIVATE
                 cxx_std_20
